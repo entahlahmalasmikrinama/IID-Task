@@ -1,0 +1,66 @@
+{
+  "name": "Error Monitoring & Email Alert",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "d0007ff9-7668-4226-b2ca-8d668bc0c1b5",
+      "name": "Error Trigger"
+    },
+    {
+      "parameters": {
+        "fromEmail": "entahlahmen123450@gmail.com",
+        "toEmail": "entahlahmen123450@gmail.com",
+        "subject": "IID ALERT",
+        "html": "THERE IS AN ISSUE",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        224,
+        0
+      ],
+      "id": "714a63f8-3d65-472b-bdb1-e6cee18625c5",
+      "name": "Send an Email",
+      "webhookId": "07ad55b5-a75e-4261-8760-3416bdd47977",
+      "credentials": {
+        "smtp": {
+          "id": "fkVWyD3vtFPkSzXF",
+          "name": "SMTP account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Send an Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "46739b8b-ae63-41ae-b437-edb357f05041",
+  "meta": {
+    "instanceId": "f976484bf1b82906202e5c4a39b405f3ab3d2c9e4bccbe38b93927f9f104a99d"
+  },
+  "nodeGroups": [],
+  "id": "vT6PUK42oqZP7ESx",
+  "tags": []
+}
