@@ -1,4 +1,4 @@
-# IID Automation Engineer — n8n + Python starter
+# IID Automation Engineer - n8n + Python starter
 
 A local prototype for the IID technical task:
 1. Receive a new signup through an n8n webhook.
@@ -57,7 +57,7 @@ In `.env`:
 ```env
 AI_PROVIDER=gemini
 GEMINI_API_KEY=your_key_here
-GEMINI_MODEL=gemini-2.0-flash
+GEMINI_MODEL=gemini-3.5-flash
 ```
 
 Restart:
